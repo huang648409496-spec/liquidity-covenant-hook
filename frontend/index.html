@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Liquidity Covenant Hook</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span>
+          </div>
+          <div>
+            <p class="eyebrow">X Layer / Uniswap V4 / LP-OPS</p>
+            <h1>Liquidity Covenant Hook</h1>
+          </div>
+        </div>
+        <div class="network-pill">
+          <span class="status-dot"></span>
+          DEMO_POOL::196
+        </div>
+      </header>
+
+      <section class="dashboard" aria-label="Pool Passport dashboard">
+        <article class="passport panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Pool Passport</p>
+              <h2>Launch Pool Credibility</h2>
+            </div>
+            <div class="score-ring" id="scoreRing" aria-label="Pool score">
+              <span id="scoreValue">50</span>
+            </div>
+          </div>
+
+          <div class="score-band">
+            <div>
+              <p class="metric-label">Status</p>
+              <strong id="scoreLabel">Watch</strong>
+            </div>
+            <div>
+              <p class="metric-label">Block</p>
+              <strong id="blockNumber">1000</strong>
+            </div>
+            <div>
+              <p class="metric-label">Pool ID</p>
+              <strong id="poolIdValue">0x78c7...4ef5</strong>
+            </div>
+          </div>
+
+          <div class="metrics">
+            <div class="metric">
+              <p>Committed Liquidity</p>
+              <strong id="committedLiquidity">0</strong>
+            </div>
+            <div class="metric">
+              <p>Total Liquidity</p>
+              <strong id="totalLiquidity">0</strong>
+            </div>
+            <div class="metric">
+              <p>Completed</p>
+              <strong id="completedCovenants">0</strong>
+            </div>
+            <div class="metric danger">
+              <p>Broken</p>
+              <strong id="brokenCovenants">0</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="vault panel">
+          <div class="panel-head compact">
+            <div>
+              <p class="eyebrow">Covenant Vault</p>
+              <h2>Penalty Reserve</h2>
+            </div>
+          </div>
+
+          <div class="vault-balance">
+            <span id="vaultBalance">0.00</span>
+            <small>COV tokens</small>
+          </div>
+
+          <div class="split-metrics">
+            <div>
+              <p class="metric-label">Token A Fees</p>
+              <strong id="vault0">0.00</strong>
+            </div>
+            <div>
+              <p class="metric-label">Token B Fees</p>
+              <strong id="vault1">0.00</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="actions panel">
+          <div class="panel-head compact">
+            <div>
+              <p class="eyebrow">LP Flow</p>
+              <h2>Covenant Actions</h2>
+            </div>
+          </div>
+
+          <div class="button-grid">
+            <button type="button" data-action="addFlexible">Add Flexible</button>
+            <button type="button" data-action="addCommitted" class="primary">Add Covenant</button>
+            <button type="button" data-action="breakCovenant" class="warn">Early Exit</button>
+            <button type="button" data-action="advanceBlocks">Advance Blocks</button>
+            <button type="button" data-action="completeCovenant" class="primary quiet">Mature Exit</button>
+            <button type="button" data-action="resetDemo">Reset</button>
+          </div>
+
+          <div class="config-grid">
+            <label>
+              Commitment
+              <input id="commitmentBlocks" type="number" min="20" max="250000" value="50" />
+            </label>
+            <label>
+              Liquidity
+              <input id="liquidityInput" type="number" min="100" max="10000" value="1200" />
+            </label>
+          </div>
+        </article>
+      </section>
+
+      <section class="lower-grid">
+        <article class="positions panel">
+          <div class="panel-head compact">
+            <div>
+              <p class="eyebrow">Positions</p>
+              <h2>Active LP Covenants</h2>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>LP</th>
+                  <th>Mode</th>
+                  <th>Liquidity</th>
+                  <th>Unlock</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="positionsBody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="events panel">
+          <div class="panel-head compact">
+            <div>
+              <p class="eyebrow">Explorer Feed</p>
+              <h2>Hook Events</h2>
+            </div>
+          </div>
+          <div class="event-list" id="eventList"></div>
+        </article>
+      </section>
+
+      <section class="deploy-grid">
+        <article class="deployment panel">
+          <div class="panel-head compact">
+            <div>
+              <p class="eyebrow">Deployment</p>
+              <h2>X Layer Contracts</h2>
+            </div>
+          </div>
+          <div class="address-grid" id="addressGrid"></div>
+          <div class="tx-grid" id="txGrid"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

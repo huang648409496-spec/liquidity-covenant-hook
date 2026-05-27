@@ -1,0 +1,16 @@
+{
+  "network": "X Layer",
+  "chainId": 196,
+  "source": "https://developers.uniswap.org/docs/protocols/v4/deployments",
+  "contracts": {
+    "PoolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+    "PositionDescriptor": "0x9E9fBBEf0e1BD752E83DE5AcfF3d0C936A9E5A4B",
+    "PositionManager": "0xCF1EAFc6928dC385A342E7c6491D371d2871458B",
+    "Quoter": "0x8928074ca1B241D8ec02815881c1AF11e8bC5219",
+    "StateView": "0x76Fd297e2D437cd7f76d50F01AfE6160f86E9990",
+    "UniversalRouter": "0xDa00aE15D3A71466517129255255dB7C0c0956d3",
+    "UniversalRouter211": "0x8b844F885672f333bC0042CB669255f93A4c1E6b",
+    "Permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3"
+  }
+}
+

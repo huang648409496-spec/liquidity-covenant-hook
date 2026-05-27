@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+cache/
+out/
+broadcast/
+coverage/
+.env
+.env.*
+!.env.example
+.chrome-profile/
+.chrome-verify-profile/
+.edge-profile/
+*.log
+.DS_Store

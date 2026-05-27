@@ -1,0 +1,18 @@
+﻿{
+    "network":  "X Layer",
+    "chainId":  196,
+    "rpcUrl":  "https://rpc.xlayer.tech",
+    "deployer":  "0x92E57869F6b978D41c4B4678e6680Af1ee3e671D",
+    "poolId":  "0xc20c8a43d362d8bf7df435dab7fcabd2f55eb080436c89086281cc0135239568",
+    "createdAt":  "2026-05-26T14:36:29.2213335Z",
+    "transactions":  {
+                         "addBrokenCovenant":  "0x69339f6780dadc366ec19a21dd637226f58a26fbb894302cc74a40f474af63b8",
+                         "breakBrokenCovenant":  "0xb8dceac839fab4a4cf3de0f653b4e79b5e85f70663448473e9a5ba8b75d0d10e",
+                         "addMatureCovenant":  "0xcdbe4870c99f4b657e6bdea25733232836d730342afea65c996584844a76490a",
+                         "completeCovenant":  "0x35e3222152aac3afca8df9388c9fa116833097b76400e1e9a76fd057ad5e56fb"
+                     },
+    "covenantIds":  {
+                        "realBrokenExit":  "0xc07e188b1bb75f8f48c7358bef4c7cb7149c440924bb2a5871170cf46002eadb",
+                        "matureExit":  "0x427fc1a27b0a5af2c91beca9c00b66e7498416e707883c8f540f837db566e1d8"
+                    }
+}

@@ -1,0 +1,23 @@
+﻿{
+    "network":  "X Layer",
+    "chainId":  196,
+    "rpcUrl":  "https://rpc.xlayer.tech",
+    "deployer":  "0x92E57869F6b978D41c4B4678e6680Af1ee3e671D",
+    "createdAt":  "2026-05-27T05:44:20.0029348Z",
+    "poolManager":  "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+    "stateView":  "0x76Fd297e2D437cd7f76d50F01AfE6160f86E9990",
+    "currency0":  "0x32695F3c3155Cfb31AdB9C736a73fe8B87eCFC99",
+    "currency1":  "0xe48f31f68Ec4d6c1BB83E24fe9F354B7D205E80D",
+    "fee":  3000,
+    "tickSpacing":  60,
+    "hook":  "0xE013Fc6b24d0b99a6da2068ACCCbc373Dc9F0500",
+    "sqrtPriceX96":  "79228162514264337593543950336",
+    "poolId":  "0x78c7833d96d8afe422a16dd85cfa9062650fd078c0bdad7ac8b0cd4025494ef5",
+    "initializeTx":  "0x10140e80edcbf28969e17c3f103789a659d725cf64466a4578f84ae91ec2ba3a",
+    "slot0":  [
+                  "79228162514264337593543950336 [7.922e28]",
+                  "0",
+                  "0",
+                  "3000"
+              ]
+}

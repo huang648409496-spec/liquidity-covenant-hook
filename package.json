@@ -1,0 +1,27 @@
+{
+  "name": "liquidity-covenant-hook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test_covenant_logic.mjs",
+    "compile:solidity": "node scripts/compile_solidity.mjs",
+    "forge:build": "cd contracts && C:\\Users\\cable\\.foundry\\bin\\forge.exe build",
+    "forge:test": "cd contracts && C:\\Users\\cable\\.foundry\\bin\\forge.exe test",
+    "verify:browser": "node scripts/verify_browser.mjs",
+    "authorize:v4-adapter": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\\authorize_v4_adapter.ps1",
+    "verify:v4-adapter": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\\verify_v4_adapter.ps1",
+    "create:v4-pool": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\\create_v4_pool.ps1",
+    "verify:v4-pool": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\\verify_v4_pool.ps1",
+    "demo:healthcheck": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\\demo_healthcheck.ps1",
+    "dev": "node scripts/serve_frontend.mjs",
+    "check:frontend": "node scripts/check_frontend.mjs"
+  },
+  "devDependencies": {
+    "solc": "^0.8.35"
+  },
+  "dependencies": {
+    "@uniswap/v4-core": "^1.0.2",
+    "@uniswap/v4-periphery": "^1.0.3"
+  }
+}

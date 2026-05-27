@@ -1,0 +1,7 @@
+{
+  "network": "X Layer Testnet",
+  "chainId": 1952,
+  "note": "Do not assume official Uniswap v4 contracts are deployed here. Deploy the v4 stack or use X Layer mainnet addresses from xlayer-mainnet.json.",
+  "contracts": {}
+}
+

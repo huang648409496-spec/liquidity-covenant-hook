@@ -1,0 +1,40 @@
+{
+  "network": "X Layer",
+  "chainId": 196,
+  "explorerBase": "https://www.oklink.com/x-layer",
+  "deployer": "0x92E57869F6b978D41c4B4678e6680Af1ee3e671D",
+  "contracts": {
+    "CovenantVault": "0xe075498FF594A0a2d677be7C7e5d6a2f47AED497",
+    "LiquidityCovenantHook": "0xdB874164F7938b7315D888618700Cd9F8ECb34c5",
+    "CovenantLiquidityRouter": "0x51b2c0F8171111862a36dA14fc4928838fa17056",
+    "LiquidityCovenantV4Hook": "0xE013Fc6b24d0b99a6da2068ACCCbc373Dc9F0500",
+    "PoolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+    "Token0": "0x32695F3c3155Cfb31AdB9C736a73fe8B87eCFC99",
+    "Token1": "0xe48f31f68Ec4d6c1BB83E24fe9F354B7D205E80D"
+  },
+  "v4Adapter": {
+    "hookFlags": "0x0500",
+    "deployTx": "0x06b86b8733707cef8e639ae7578aacd0fd38166f2f0cdb172c65743d6376ffcb",
+    "authorizeTx": "0x0a94063770a2cac251f4e69f0e76a0918f34e6b01b688f59a2e48515af3aee2d",
+    "authorizedCore": true
+  },
+  "v4Pool": {
+    "poolId": "0x78c7833d96d8afe422a16dd85cfa9062650fd078c0bdad7ac8b0cd4025494ef5",
+    "initializeTx": "0x10140e80edcbf28969e17c3f103789a659d725cf64466a4578f84ae91ec2ba3a",
+    "sqrtPriceX96": "79228162514264337593543950336",
+    "fee": 3000,
+    "tickSpacing": 60,
+    "slot0": [
+      "79228162514264337593543950336 [7.922e28]",
+      "0",
+      "0",
+      "3000"
+    ]
+  },
+  "demoTransactions": {
+    "addBrokenCovenant": "0x69339f6780dadc366ec19a21dd637226f58a26fbb894302cc74a40f474af63b8",
+    "breakBrokenCovenant": "0xb8dceac839fab4a4cf3de0f653b4e79b5e85f70663448473e9a5ba8b75d0d10e",
+    "addMatureCovenant": "0xcdbe4870c99f4b657e6bdea25733232836d730342afea65c996584844a76490a",
+    "completeCovenant": "0x35e3222152aac3afca8df9388c9fa116833097b76400e1e9a76fd057ad5e56fb"
+  }
+}

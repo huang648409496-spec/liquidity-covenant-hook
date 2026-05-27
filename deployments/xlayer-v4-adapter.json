@@ -1,0 +1,18 @@
+﻿{
+    "network":  "X Layer",
+    "chainId":  196,
+    "rpcUrl":  "https://rpc.xlayer.tech",
+    "deployer":  "0x92E57869F6b978D41c4B4678e6680Af1ee3e671D",
+    "deployedAt":  "2026-05-26T15:24:34.4519482Z",
+    "create2Deployer":  "0x4e59b44847b379578588920cA78FbF26c0B4956C",
+    "poolManager":  "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+    "covenantCore":  "0xdB874164F7938b7315D888618700Cd9F8ECb34c5",
+    "v4Adapter":  "0xE013Fc6b24d0b99a6da2068ACCCbc373Dc9F0500",
+    "hookFlags":  "0x0500",
+    "salt":  "0x000000000000000000000000000000000000000000000000000000000000874e",
+    "deployTx":  "0x06b86b8733707cef8e639ae7578aacd0fd38166f2f0cdb172c65743d6376ffcb",
+    "authorizedCore":  true,
+    "routerBefore":  "0x51b2c0F8171111862a36dA14fc4928838fa17056",
+    "routerAfter":  "0xE013Fc6b24d0b99a6da2068ACCCbc373Dc9F0500",
+    "authorizeTx":  "0x0a94063770a2cac251f4e69f0e76a0918f34e6b01b688f59a2e48515af3aee2d"
+}
